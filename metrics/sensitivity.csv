@@ -1,0 +1,6 @@
+parameter,setting,validation_mre_mm,test_mre_mm,test_sdr_2mm_pct
+Branch factor,5,1.126,1.146,85.72
+RoI radius (feature units),1.5,1.122,1.149,85.82
+Merge radius (canvas pixels),6,1.132,1.157,85.45
+Beam width,9,1.121,1.158,85.66
+Search rounds,6,1.120,1.167,85.20

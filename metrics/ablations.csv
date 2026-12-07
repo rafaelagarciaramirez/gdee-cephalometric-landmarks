@@ -1,0 +1,7 @@
+variant,test_mre_mm,difference_from_retrained_full_mm
+"Full model, retrained",1.175,0.000
+Feedforward state,1.164,-0.011
+Without path loss,1.315,+0.140
+"Greedy, beam width 1",1.317,+0.142
+Without feature pyramid,1.639,+0.464
+Without landmark embedding,37.27,+36.10

@@ -1,0 +1,5 @@
+split,landmarks,mre_mm,sdr_2mm_pct,sdr_2_5mm_pct,sdr_3mm_pct,sdr_4mm_pct
+Aariz validation,29,1.130,85.86,91.22,94.23,97.20
+Aariz test,29,1.189,85.13,90.46,93.38,96.41
+PKU validation,19,1.147,,,,
+PKU test,19,1.171,87.17,93.09,94.74,99.34

@@ -1,0 +1,5 @@
+method,protocol,mre_mm,sdr_2mm_pct
+Aariz dataset cascade [khalid2025aariz],"Aariz test, 29 landmarks",1.789,78.44
+ScaleCeph [rehman2026scaleceph],"Aariz-19 test, 19 landmarks",1.076,88.8
+Anatomy-guided HRNet [mohapatra2026anatomy],"Pooled test, 25-landmark protocol",1.04,88.4
+Cascaded CNN [zeng2021cascaded],"External PKU cohort, 19 landmarks",2.02,64.81
